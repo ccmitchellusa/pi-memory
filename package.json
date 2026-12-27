@@ -1,0 +1,13 @@
+{
+  "name": "pi-memory",
+  "version": "0.1.0",
+  "description": "Persistent, file-based memory for the Pi coding agent, in Claude Code's MEMORY.md format. Local files only.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "lib.js"],
+  "keywords": ["pi", "pi-package", "pi-extension", "memory", "coding-agent"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test.js" },
+  "pi": { "extensions": ["./index.js"] }
+}
